@@ -4,7 +4,32 @@
 // all UI texts [arabic, english]
 const TEXTS = {
   brand: ["درع الحشود", "Crowd Shield"],
-  tagline: ["نتنبأ بالخطر قبل ما يصير", "We predict risk before it happens"],
+  tagline: ["نتنبأ بالخطر قبل وقوعه", "We predict risk before it happens"],
+  orgLoginT: ["تسجيل دخول المنظمين", "Organizer sign in"],
+  username: ["اسم المستخدم", "Username"],
+  usernamePh: ["اسم المستخدم أو البريد الإلكتروني", "Username or email"],
+  password: ["كلمة المرور", "Password"],
+  password2: ["تأكيد كلمة المرور", "Confirm password"],
+  notRobot: ["أنا لست روبوتًا", "I'm not a robot"],
+  robotErr: ["يرجى التأكيد أنك لست روبوتًا", "Please confirm you are not a robot"],
+  noAccount: ["ليس لديك حساب؟", "No account?"],
+  registerLink: ["تسجيل جديد كمنظم", "Register as an organizer"],
+  registerT: ["تسجيل منظم جديد", "New organizer registration"],
+  fullName: ["الاسم الكامل", "Full name"],
+  email: ["البريد الإلكتروني", "Email"],
+  passErr: ["كلمتا المرور غير متطابقتين", "Passwords do not match"],
+  createAcc: ["إنشاء الحساب", "Create account"],
+  haveAccount: ["لديك حساب؟", "Have an account?"],
+  loginLink: ["تسجيل الدخول", "Sign in"],
+  otpT: ["التحقق من رقم الجوال", "Verify your mobile number"],
+  otpS: ["أدخل رمز التحقق المرسل إلى جوالك", "Enter the code sent to your phone"],
+  verifyBtn: ["تحقق ودخول", "Verify and continue"],
+  resend: ["إعادة إرسال الرمز", "Resend code"],
+  otpResent: ["تم إرسال رمز جديد ✓", "New code sent ✓"],
+  adminT: ["دخول شركات التأمين (مسؤول النظام)", "Insurer sign in (admin)"],
+  adminUser: ["البريد الإلكتروني للمسؤول", "Admin email"],
+  adminBtn: ["دخول شركات التأمين", "Insurer sign in"],
+  backOrg: ["العودة لدخول المنظمين", "Back to organizer sign in"],
   insurer: ["شركة تأمين", "Insurance company"],
   organizer: ["منظم فعالية", "Event organizer"],
   phone: ["رقم الجوال", "Mobile number"],
@@ -14,10 +39,7 @@ const TEXTS = {
   logout: ["تسجيل خروج", "Log out"],
   roleOrg: ["منظم فعالية", "Event organizer"],
   roleIns: ["شركة التأمين الوطنية", "National Insurance Co."],
-  byIns: [
-    "مقدّمة لك من شركة التأمين الوطنية",
-    "Provided to you by National Insurance Co.",
-  ],
+  byIns: ["مقدّمة لك من شركة التأمين الوطنية", "Provided to you by National Insurance Co."],
   byInsSub: [
     "المنصة مجانية للمنظم – شريكك في تقليل المخاطر",
     "Free for organizers – your partner in reducing risk",
@@ -65,10 +87,7 @@ const TEXTS = {
   evac: ["وقت الإخلاء المتوقع", "Expected evacuation time"],
   min: ["دقيقة", "min"],
   choke: ["نقطة الاختناق", "Choke point"],
-  past: [
-    "مقارنة مع 3 فعاليات سابقة في نفس الموقع",
-    "Compared with 3 past events at this venue",
-  ],
+  past: ["مقارنة مع 3 فعاليات سابقة في نفس الموقع", "Compared with 3 past events at this venue"],
   lastYear: ["2026", "2026"],
   now: ["الحالية", "Now"],
   pastNote: [
@@ -88,10 +107,7 @@ const TEXTS = {
   f1: ["فتح بوابة احتياط", "Open a backup gate"],
   f1d: ["تخفف الضغط عن البوابة 3 بنسبة 35%", "Relieves Gate 3 pressure by 35%"],
   f2: ["توزيع البوابات على التذاكر", "Assign gates on tickets"],
-  f2d: [
-    "كل زائر يعرف بوابته قبل يوصل",
-    "Every visitor knows their gate before arriving",
-  ],
+  f2d: ["كل زائر يعرف بوابته قبل يوصل", "Every visitor knows their gate before arriving"],
   f3: ["زيادة المنظمين عند البوابة 3", "More stewards at Gate 3"],
   f3d: ["تسريع الدخول وتنظيم الطابور", "Faster entry and organized queues"],
   f4: ["تقسيم أوقات الدخول", "Staggered entry times"],
@@ -125,10 +141,7 @@ const TEXTS = {
   digTicket: ["تذكرة رقمية", "Digital ticket"],
   seat: ["المقعد", "Seat"],
   yourGate: ["بوابتك", "Your gate"],
-  useGate: [
-    "ادخل من بوابتك لتجنب الزحام",
-    "Enter through your gate to avoid crowding",
-  ],
+  useGate: ["ادخل من بوابتك لتجنب الزحام", "Enter through your gate to avoid crowding"],
   liveT: ["المراقبة يوم الفعالية", "Event-day monitoring"],
   liveS: [
     "نقارن المتوقع من التذاكر مع العدد الفعلي من الكاميرات",
@@ -136,42 +149,22 @@ const TEXTS = {
   ],
   exp: ["المتوقع من التذاكر", "Expected (tickets)"],
   act: ["الفعلي من الكاميرا", "Actual (camera)"],
-  alertT: [
-    "⚠️ البوابة 3 بتزحم بعد 8 دقايق",
-    "⚠️ Gate 3 will be congested in 8 minutes",
-  ],
-  alertS: [
-    "العدد الفعلي أعلى من المتوقع بـ 53%",
-    "Actual count is 53% above expected",
-  ],
+  alertT: ["⚠️ البوابة 3 بتزحم بعد 8 دقايق", "⚠️ Gate 3 will be congested in 8 minutes"],
+  alertS: ["العدد الفعلي أعلى من المتوقع بـ 53%", "Actual count is 53% above expected"],
   okT: ["✓ تم تحويل الزوار للبوابة 1", "✓ Visitors redirected to Gate 1"],
-  okS: [
-    "الكثافة المتوقعة نزلت تحت الحد الآمن",
-    "Forecast density dropped below the safe limit",
-  ],
+  okS: ["الكثافة المتوقعة نزلت تحت الحد الآمن", "Forecast density dropped below the safe limit"],
   applyFix: ["طبّق الحل", "Apply fix"],
-  forecastT: [
-    "توقع الكثافة خلال 15 دقيقة – البوابة 3",
-    "Density forecast, next 15 min – Gate 3",
-  ],
+  forecastT: ["توقع الكثافة خلال 15 دقيقة – البوابة 3", "Density forecast, next 15 min – Gate 3"],
   limit: ["الحد الآمن", "Safe limit"],
   privacy: [
     "الكاميرات تعدّ الأشخاص فقط ولا تتعرف على الوجوه، ولا نحفظ أي صور (متوافق مع نظام حماية البيانات الشخصية)",
     "Cameras only count people – no face recognition, no images stored (PDPL compliant)",
   ],
   visitorT: ["جوال الزائر", "Visitor's phone"],
-  visitorS: [
-    "يوصل الإشعار للزوار القريبين من البوابة 3",
-    "Sent to visitors near Gate 3",
-  ],
-  notif: [
-    "البوابة 3 مزدحمة، استخدم البوابة 1 🚶 (3 دقائق مشي)",
-    "Gate 3 is crowded, use Gate 1 🚶 (3 min walk)",
-  ],
-  toClaim: [
-    "بعد الفعالية: المطالبات (جهة شركة التأمين)",
-    "After the event: claims (insurer view)",
-  ],
+  visitorS: ["يوصل الإشعار للزوار القريبين من البوابة 3", "Sent to visitors near Gate 3"],
+  notifTitle: ["⚠️ ازدحام عند بوابتك", "⚠️ Congestion at your gate"],
+  notif: ["اذهب للبوابة البديلة رقم 1 🚶 (3 دقائق مشي)", "Go to alternative Gate 1 🚶 (3 min walk)"],
+  notifQr: ["امسح الرمز عند البوابة 1 للدخول", "Scan this code at Gate 1 to enter"],
   insK: ["لوحة شركة التأمين", "INSURER DASHBOARD"],
   insT: ["نظرة عامة", "Overview"],
   insS: [
@@ -199,32 +192,88 @@ const TEXTS = {
   wait: ["بانتظار التقرير", "Awaiting report"],
   pending: ["بانتظار", "Pending"],
   oppT: ["فرص جديدة", "New opportunities"],
-  oppS: [
-    "فعاليات معلنة لم نرصد لها وثيقة في بياناتنا",
-    "Announced events with no policy found in our data",
-  ],
+  oppS: ["فعاليات معلنة لم نرصد لها وثيقة في بياناتنا", "Announced events with no policy found in our data"],
   verify: ["تحتاج تحقق", "Needs verification"],
   contact: ["تواصل مع المنظم", "Contact organizer"],
   contacted: ["تم إرسال دعوة للمنظم ✓", "Invitation sent to organizer ✓"],
   repK: ["تقرير المخاطر للمكتتب", "UNDERWRITER RISK REPORT"],
   beforeAfter: ["قبل وبعد التحسينات", "Before & after improvements"],
-  applied: [
-    "التحسينات اللي طبّقها المنظم",
-    "Improvements applied by organizer",
-  ],
+  applied: ["التحسينات اللي طبّقها المنظم", "Improvements applied by organizer"],
   evac2: ["وقت الإخلاء", "Evacuation time"],
   uwT: ["قرار المكتتب", "Underwriter decision"],
-  o1: ["اعتماد", "Approve"],
-  o2: ["تعديل", "Adjust"],
-  o3: ["خصم", "Discount"],
-  disc: ["نسبة الخصم", "Discount %"],
-  notes: ["ملاحظات", "Notes"],
-  discNote: [
+  decAccept: ["قبول", "Accept"],
+  decInspect: ["طلب معاينة ميدانية", "Request site inspection"],
+  decReject: ["رفض", "Decline"],
+  disc: ["نسبة الخصم (عند القبول)", "Discount % (on acceptance)"],
+  inspectDate: ["الموعد المقترح للمعاينة", "Proposed inspection date"],
+  rejectReason: ["سبب الرفض", "Reason for declining"],
+  rr1: ["مستوى الخطر أعلى من الحد المقبول", "Risk above acceptable level"],
+  rr2: ["بيانات الفعالية غير مكتملة", "Incomplete event data"],
+  rr3: ["عدم استيفاء اشتراطات السلامة", "Safety requirements not met"],
+  noteAccept: [
     "الخصم قرار شركة التأمين وفق معاييرها – المنصة تقدم التقييم فقط",
     "Discounts are the insurer's decision per its criteria – the platform only provides the assessment",
   ],
-  saveDec: ["حفظ القرار", "Save decision"],
-  savedOk: ["تم حفظ القرار ✓", "Decision saved ✓"],
+  noteInspect: [
+    "يُكلَّف مختص من شركة التأمين بزيارة الموقع للتحقق من البيانات وإجراءات السلامة قبل إصدار القرار النهائي",
+    "An insurer specialist visits the site to verify the data and safety measures before the final decision",
+  ],
+  noteReject: [
+    "يُبلَّغ المنظم بسبب الرفض، ويمكنه تطبيق حلول إضافية وإعادة إرسال التقرير",
+    "The organizer is informed of the reason and can apply more fixes and resubmit the report",
+  ],
+  sendDec: ["إرسال القرار", "Send decision"],
+  sentAccept: ["تم إرسال قرار القبول للمنظم ✓", "Acceptance sent to organizer ✓"],
+  sentInspect: [
+    "تم طلب معاينة ميدانية، وسيتواصل المختص مع المنظم لتأكيد الموعد ✓",
+    "Site inspection requested – the specialist will contact the organizer to confirm ✓",
+  ],
+  sentReject: ["تم إرسال قرار الرفض للمنظم مع السبب ✓", "Decline sent to organizer with the reason ✓"],
+  ackT: ["إقرار المنظم", "Organizer acknowledgement"],
+  ackS: [
+    "يلزم الإقرار بالبنود التالية لاستيفاء شروط التغطية التأمينية:",
+    "The following must be acknowledged to meet the insurance coverage conditions:",
+  ],
+  ack1: [
+    "أقرّ بصحة البيانات المدخلة وسلامة نتائج التنبؤ وعدم التلاعب بها.",
+    "I confirm the entered data is accurate and the prediction results have not been tampered with.",
+  ],
+  ack2: [
+    "ألتزم بتوزيع الحضور آليًا على البوابات وفق نتائج التنبؤ والطاقة الاستيعابية لكل بوابة.",
+    "I commit to automatically distributing attendees across gates based on the prediction results and each gate's capacity.",
+  ],
+  ack3: [
+    "ألتزم بإدراج رقم البوابة المخصصة آليًا على كل تذكرة بعد إتمام الحجز، دون إتاحة اختيار البوابة أو تغييرها من قبل الحضور.",
+    "I commit to automatically printing the assigned gate number on every ticket after booking, without letting attendees choose or change the gate.",
+  ],
+  payT: ["رسوم معالجة الطلب التأميني", "Insurance application processing fee"],
+  payS: [
+    "تُسدَّد الرسوم لبدء دراسة الطلب وإجراء المحاكاة وإعداد تقرير المخاطر",
+    "The fee starts the review, the simulation and the risk report",
+  ],
+  paySummary: ["ملخص الطلب", "Order summary"],
+  payEvent: ["الفعالية", "Event"],
+  payFee: ["رسوم معالجة الطلب", "Processing fee"],
+  payVat: ["ضريبة القيمة المضافة (15%)", "VAT (15%)"],
+  payTotal: ["الإجمالي", "Total"],
+  payMethod: ["وسيلة الدفع", "Payment method"],
+  cardName: ["الاسم على البطاقة", "Name on card"],
+  cardNo: ["رقم البطاقة", "Card number"],
+  cardExp: ["تاريخ الانتهاء", "Expiry date"],
+  appleNote: [
+    "سيتم توجيهك لإتمام الدفع عبر Apple Pay على جهازك",
+    "You will complete the payment with Apple Pay on your device",
+  ],
+  payBtn: ["ادفع", "Pay"],
+  paySecure: ["دفع آمن ومشفّر", "Secure, encrypted payment"],
+  payNote: [
+    "هذه الرسوم لا تعني الموافقة على التأمين، وفي حال قبول الطلب ستُخصم لاحقًا من قيمة التأمين.",
+    "This fee does not mean the insurance is approved. If the application is accepted, it will be deducted from the insurance amount.",
+  ],
+  paid: ["تمت عملية الدفع بنجاح ✓", "Payment completed ✓"],
+  ackOk: ["أوافق وأتابع", "Agree and continue"],
+  cancel: ["إلغاء", "Cancel"],
+  notes: ["ملاحظات", "Notes"],
   clK: ["المطالبات", "CLAIMS"],
   clT: ["مطالبة تلقائية", "Automatic claim"],
   clS: [
@@ -232,17 +281,11 @@ const TEXTS = {
     "When a policy condition is met, the platform gathers evidence and files the claim – no paperwork",
   ],
   cond: ["شرط الوثيقة", "Policy condition"],
-  condT: [
-    "كثافة فوق الحد المسموح لمدة 10 دقائق",
-    "Density above the limit for 10 minutes",
-  ],
+  condT: ["كثافة فوق الحد المسموح لمدة 10 دقائق", "Density above the limit for 10 minutes"],
   policy: ["الوثيقة", "Policy"],
   ev1: ["مهرجان الرياض الموسيقي", "Riyadh Music Festival"],
   trig: ["تم رصد تحقق الشرط", "Condition triggered"],
-  trigS: [
-    "الكثافة تجاوزت الحد لمدة 13 دقيقة",
-    "Density exceeded the limit for 13 minutes",
-  ],
+  trigS: ["الكثافة تجاوزت الحد لمدة 13 دقيقة", "Density exceeded the limit for 13 minutes"],
   evidence: ["الأدلة المجمّعة تلقائيًا", "Automatically collected evidence"],
   time: ["الوقت", "Time"],
   peak: ["أعلى كثافة", "Peak density"],
@@ -253,10 +296,7 @@ const TEXTS = {
   p4: ["قيد المراجعة", "Under review"],
   p5: ["قرار شركة التأمين", "Insurer decision"],
   clDet: ["عرض تفاصيل المطالبة", "View claim details"],
-  clOpen: [
-    "رقم المطالبة CL-0921 – قيد المراجعة",
-    "Claim CL-0921 – under review",
-  ],
+  clOpen: ["رقم المطالبة CL-0921 – قيد المراجعة", "Claim CL-0921 – under review"],
   clNote: [
     "بدل أسابيع من الأوراق، المطالبة جاهزة خلال دقائق",
     "Instead of weeks of paperwork, the claim is ready in minutes",
@@ -273,13 +313,14 @@ const TEXTS = {
   whoI: ["شركة التأمين", "INSURER"],
   whoX: ["بعد الاعتماد", "AFTER APPROVAL"],
   jcap: [
-    "رحلة واحدة متصلة: كل خطوة يسويها المنظم تظهر عند شركة التأمين",
-    "One connected journey: every organizer step shows up at the insurer",
+    "رحلة واحدة متصلة: كل خطوة ينفذها المنظم تظهر لدى شركة التأمين",
+    "One connected journey: every organizer step is visible to the insurer",
   ],
-  toIns: [
-    "شوف التقرير من جهة شركة التأمين ←",
-    "See the report as the insurer →",
+  awaitDec: [
+    "⏳ تم إرسال التقرير – بانتظار قرار شركة التأمين",
+    "⏳ Report sent – awaiting the insurer's decision",
   ],
+  j5o: ["إرسال التقرير للتأمين", "Send report to insurer"],
   newRep: ["تقرير جديد", "New report"],
   newRepT: [
     "📩 وصل تقرير مخاطر جديد من شركة صدى للترفيه – مهرجان الرياض الموسيقي",
@@ -290,10 +331,7 @@ const TEXTS = {
     "رمز QR مشفّر برقم البوابة – يفتح فقط عند بوابتك",
     "QR is encoded with the gate number – it only opens at your gate",
   ],
-  pickGate: [
-    "اضغط على أي بوابة لعرض تذكرتها",
-    "Click a gate to preview its ticket",
-  ],
+  pickGate: ["اضغط على أي بوابة لعرض تذكرتها", "Click a gate to preview its ticket"],
   clDisc: [
     "⚖️ رصد الشرط وجمع الأدلة لا يعني الموافقة التلقائية على المطالبة أو التعويض – القرار النهائي لشركة التأمين بعد المراجعة",
     "⚖️ Detecting the condition and collecting evidence does not mean automatic claim approval or payout – the final decision is the insurer's after review",
@@ -309,6 +347,7 @@ const TEXTS = {
 };
 
 // app state
+let decision = "accept";
 let lang = "ar",
   role = "org",
   reportSent = false,
@@ -370,9 +409,8 @@ function calcPremium(s, p = 50000) {
 function render() {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  document
-    .querySelectorAll("[data-t]")
-    .forEach((e) => (e.textContent = t(e.dataset.t)));
+  document.querySelectorAll("[data-t]").forEach((e) => (e.textContent = t(e.dataset.t)));
+  document.querySelectorAll("[data-ph]").forEach((e) => (e.placeholder = t(e.dataset.ph)));
   $("langBtn").textContent = lang === "ar" ? "EN" : "عربي";
   $("roleTag").textContent = role === "org" ? t("roleOrg") : t("roleIns");
   renderJourney();
@@ -407,9 +445,7 @@ function render() {
   ).join("");
   // setup
   $("fName").value = t("ev1");
-  $("fType").innerHTML = TEXTS.types[lang === "ar" ? 0 : 1]
-    .map((x) => `<option>${x}</option>`)
-    .join("");
+  $("fType").innerHTML = TEXTS.types[lang === "ar" ? 0 : 1].map((x) => `<option>${x}</option>`).join("");
   $("gateRows").innerHTML = GATES.map(
     (g, i) =>
       `<div class="gate-row">
@@ -444,27 +480,14 @@ function render() {
   $("clChart").innerHTML = lineChart(
     [2.1, 2.8, 3.6, 4.4, 5.1, 5.6, 5.4, 5.2, 4.6, 3.8, 3.0, 2.4],
     4.5,
-    [
-      "21:30",
-      "",
-      "21:40",
-      "",
-      "21:50",
-      "",
-      "22:00",
-      "",
-      "22:10",
-      "",
-      "22:20",
-      "",
-    ],
+    ["21:30", "", "21:40", "", "21:50", "", "22:00", "", "22:10", "", "22:20", ""],
     true,
   );
 }
 
 /* ---- journey bar ---- */
 // screen number -> journey step
-const JOURNEY_MAP = { 3: 1, 4: 2, 6: 4, 8: 5, 9: 6, 7: 7, 10: 8 };
+const JOURNEY_MAP = { 3: 1, 11: 1, 4: 2, 6: 4, 8: 5, 9: 6, 7: 7, 10: 8 };
 function currentJourneyStep() {
   if (curScreen === 5) return FIXES.some(([k]) => applied[k]) ? 4 : 3;
   return JOURNEY_MAP[curScreen] || 0;
@@ -474,22 +497,22 @@ function renderJourney() {
     el = $("journey");
   el.classList.toggle("hide", !c);
   if (!c) return;
-  const who = (i) =>
-    i <= 4 ? ["o", "whoO"] : i <= 6 ? ["i", "whoI"] : ["x", "whoX"];
+  const who = (i) => (i <= 4 ? ["o", "whoO"] : i <= 6 ? ["i", "whoI"] : ["x", "whoX"]);
   const sent = reportSent;
+  // the organizer never sees the underwriter's decision or the claims
+  const steps = role === "org" ? [1, 2, 3, 4, 5, 7] : [1, 2, 3, 4, 5, 6, 7, 8];
   el.innerHTML =
     '<div class="jw">' +
-    [1, 2, 3, 4, 5, 6, 7, 8]
-      .map((i) => {
+    steps
+      .map((i, idx) => {
         const done = i < c || (i === 5 && sent && c !== 5);
         const w = who(i);
+        const orgStep5 = role === "org" && i === 5;
         return (
-          (i > 1
-            ? '<span class="jsep">' + (lang === "ar" ? "‹" : "›") + "</span>"
-            : "") +
+          (idx > 0 ? '<span class="jsep">' + (lang === "ar" ? "‹" : "›") + "</span>" : "") +
           `<div class="js ${i === c ? "on" : done ? "done" : ""} ${i > 6 ? "ext" : ""}">
-            <span class="who ${w[0]}">${t(w[1])}</span>
-            <b>${t("j" + i)}</b>
+            <span class="who ${orgStep5 ? "o" : w[0]}">${t(orgStep5 ? "whoO" : w[1])}</span>
+            <b>${t(orgStep5 ? "j5o" : "j" + i)}</b>
           </div>`
         );
       })
@@ -506,12 +529,6 @@ function toInsurer() {
 }
 
 /* ---- tickets ---- */
-// after the event the story moves to the insurer side
-function toClaims() {
-  role = "ins";
-  render();
-  go(10);
-}
 
 function selectGate(i) {
   selGate = i;
@@ -524,8 +541,7 @@ function renderTicket() {
   document
     .querySelectorAll(".screen#s6 .gate")
     .forEach((e) => (e.textContent = t("gate") + " " + (selGate + 1)));
-  $("qrCode").textContent =
-    "GATE-0" + (selGate + 1) + " · TKT-5" + (1000 + selGate * 137);
+  $("qrCode").textContent = "GATE-0" + (selGate + 1) + " · TKT-5" + (1000 + selGate * 137);
   drawQR(selGate + 3);
 }
 
@@ -544,16 +560,57 @@ function go(n) {
   renderJourney();
   if (n === 8) $("newRep").classList.toggle("hide", !reportSent);
 }
-function pickType(r) {
-  role = r;
-  $("tOrg").classList.toggle("sel", r === "org");
-  $("tIns").classList.toggle("sel", r === "ins");
+/* ---- sign in ---- */
+function showAuth(id) {
+  ["authLogin", "authRegister", "authOtp", "authAdmin"].forEach((v) =>
+    $(v).classList.toggle("hide", v !== id),
+  );
+  $("adminBtn").classList.toggle("hide", id === "authAdmin");
+  document.querySelectorAll(".robot").forEach((r) => r.classList.remove("ok", "loading", "shake"));
 }
+
+// demo "not a robot" check
+function checkRobot(el) {
+  if (el.classList.contains("ok")) return;
+  el.classList.add("loading");
+  setTimeout(() => {
+    el.classList.remove("loading");
+    el.classList.add("ok");
+  }, 700);
+}
+
+function robotPassed(id) {
+  const el = $(id);
+  if (el.classList.contains("ok")) return true;
+  el.classList.remove("shake");
+  void el.offsetWidth;
+  el.classList.add("shake");
+  toast(t("robotErr"));
+  return false;
+}
+
+function register() {
+  const same = $("regPass").value === $("regPass2").value;
+  $("passErr").classList.toggle("hide", same);
+  if (same) showAuth("authOtp");
+}
+
 function login() {
+  if (!$("authLogin").classList.contains("hide") && !robotPassed("robotLogin")) return;
+  role = "org";
   render();
-  go(role === "org" ? 2 : 8);
+  go(2);
 }
+
+function adminLogin() {
+  if (!robotPassed("robotAdmin")) return;
+  role = "ins";
+  render();
+  go(8);
+}
+
 function logout() {
+  showAuth("authLogin");
   go(1);
 }
 function toggleLang() {
@@ -670,9 +727,7 @@ function loop() {
       }
     });
   });
-  const col = queue.map((q) =>
-    q > 110 ? "#F05A5A" : q > 55 ? "#F5C04A" : "#3FC98A",
-  );
+  const col = queue.map((q) => (q > 110 ? "#F05A5A" : q > 55 ? "#F5C04A" : "#3FC98A"));
   drawVenue(ctx, W, H, col);
   agents.forEach((a) => {
     if (a.done) return;
@@ -684,8 +739,7 @@ function loop() {
   });
   ctx.globalAlpha = 1;
   if (queue[2] > 110) {
-    ctx.strokeStyle =
-      "rgba(240,90,90," + (0.4 + 0.4 * Math.sin(tick / 6)) + ")";
+    ctx.strokeStyle = "rgba(240,90,90," + (0.4 + 0.4 * Math.sin(tick / 6)) + ")";
     ctx.lineWidth = 4;
     ctx.beginPath();
     ctx.arc(W * GATE_POS[2][0], H * 0.8, 60 + 6 * Math.sin(tick / 6), 0, 7);
@@ -695,8 +749,7 @@ function loop() {
   $("mDen").textContent = (4.8 * p).toFixed(1);
   $("mEv").textContent = Math.round(14 * p);
   $("mCh").textContent = p > 0.35 ? t("gate3") : "—";
-  $("simClock").textContent =
-    "19:" + String(Math.min(59, Math.floor(tick / 8))).padStart(2, "0");
+  $("simClock").textContent = "19:" + String(Math.min(59, Math.floor(tick / 8))).padStart(2, "0");
   if (tick < 900) raf = requestAnimationFrame(loop);
 }
 
@@ -708,8 +761,7 @@ function renderResults() {
   arc.style.stroke = riskColor(s);
   $("gVal").textContent = s;
   $("gVal").style.color = riskColor(s);
-  $("gBadge").innerHTML =
-    `<span class="badge ${riskBadgeClass(s)}">${t(riskLevel(s))}</span>`;
+  $("gBadge").innerHTML = `<span class="badge ${riskBadgeClass(s)}">${t(riskLevel(s))}</span>`;
   $("prem").textContent = formatNumber(calcPremium(s));
   const sv = calcPremium(74) - calcPremium(s);
   $("saveBox").classList.toggle("hide", sv <= 0);
@@ -743,6 +795,58 @@ function sendReport() {
   renderJourney();
 }
 
+/* ---- underwriter decision ---- */
+function pickDecision(d) {
+  decision = d;
+  document.querySelectorAll("#uwOpts .opt").forEach((b) => b.classList.toggle("sel", b.dataset.dec === d));
+  $("discBox").classList.toggle("hide", d !== "accept");
+  $("inspectBox").classList.toggle("hide", d !== "inspect");
+  $("rejectBox").classList.toggle("hide", d !== "reject");
+  const notes = { accept: "noteAccept", inspect: "noteInspect", reject: "noteReject" };
+  $("decNote").textContent = t(notes[d]);
+}
+
+function sendDecision() {
+  const msg = { accept: "sentAccept", inspect: "sentInspect", reject: "sentReject" };
+  toast(t(msg[decision]));
+}
+
+/* ---- processing fee (demo payment) ---- */
+function pickPay(m) {
+  document
+    .querySelectorAll("#payMethods .method")
+    .forEach((b) => b.classList.toggle("sel", b.dataset.m === m));
+  $("payCard").classList.toggle("hide", !["mada", "visa", "master"].includes(m));
+  $("payStc").classList.toggle("hide", m !== "stc");
+  $("payApple").classList.toggle("hide", m !== "apple");
+}
+
+function payFee() {
+  toast(t("paid"));
+  setTimeout(() => go(4), 900);
+}
+
+/* ---- organizer acknowledgement ---- */
+function openAck() {
+  ["ack1", "ack2", "ack3"].forEach((id) => ($(id).checked = false));
+  checkAck();
+  $("ackModal").classList.add("on");
+}
+
+function checkAck() {
+  const all = ["ack1", "ack2", "ack3"].every((id) => $(id).checked);
+  $("ackBtn").disabled = !all;
+}
+
+function confirmAck() {
+  $("ackModal").classList.remove("on");
+  go(11);
+}
+
+function closeAck() {
+  $("ackModal").classList.remove("on");
+}
+
 /* ---- report modal ---- */
 function openReport() {
   const s = score();
@@ -757,22 +861,13 @@ function openReport() {
   const num = (v) => `<span class="ltr">${v}</span>`;
   const money = (v) => `${num(formatNumber(v))} ${t("sar")}`;
 
-  $("repDocSub").textContent =
-    `${t("ev1")} · 18/12/2026 · ${formatNumber(50000)} ${t("att")}`;
+  $("repDocSub").textContent = `${t("ev1")} · 18/12/2026 · ${formatNumber(50000)} ${t("att")}`;
   $("repTable").innerHTML =
     `<tr><th></th><th>${t("current")}</th>${improved ? `<th>${t("improved")}</th>` : ""}</tr>` +
     row(t("riskScore"), num("74 / 100"), num(`${s} / 100`)) +
     row(t("premium"), money(calcPremium(74)), money(calcPremium(s))) +
-    row(
-      t("density") + " (" + t("perM2") + ")",
-      num("4.8"),
-      num((4.8 - 1.9 * f).toFixed(1)),
-    ) +
-    row(
-      t("evac2") + " (" + t("min") + ")",
-      num(14),
-      num(Math.round(14 - 6 * f)),
-    ) +
+    row(t("density") + " (" + t("perM2") + ")", num("4.8"), num((4.8 - 1.9 * f).toFixed(1))) +
+    row(t("evac2") + " (" + t("min") + ")", num(14), num(Math.round(14 - 6 * f))) +
     row(t("choke"), t("gate3"), t("gate3")) +
     `<tr><td>${t("rAction")}</td><td colspan="2">${actions.length ? actions.join("، ") : t("rNone")}</td></tr>`;
 
@@ -814,8 +909,7 @@ function renderLive() {
     .map(([e, a], i) => {
       const r = a / e;
       const c = r > 1.3 ? "red" : r > 1.1 ? "yel" : "";
-      const color =
-        c === "red" ? "var(--red)" : c === "yel" ? "var(--yel)" : "var(--grn)";
+      const color = c === "red" ? "var(--red)" : c === "yel" ? "var(--yel)" : "var(--grn)";
       return `
         <div class="card gcard ${c}" style="padding:14px">
           <b>${t("gate")} <span class="ltr">${i + 1}</span></b>
@@ -833,14 +927,13 @@ function renderLive() {
   $("alertBtn").classList.toggle("hide", liveFixed);
   const now = ["21:34", "", "21:38", "", "21:42", "", "21:46", "", "21:49"];
   $("chart").innerHTML = lineChart(
-    liveFixed
-      ? [3.2, 3.4, 3.5, 3.4, 3.3, 3.1, 3.0, 2.9, 2.8]
-      : [3.2, 3.6, 4.0, 4.4, 4.8, 5.1, 5.3, 5.4, 5.5],
+    liveFixed ? [3.2, 3.4, 3.5, 3.4, 3.3, 3.1, 3.0, 2.9, 2.8] : [3.2, 3.6, 4.0, 4.4, 4.8, 5.1, 5.3, 5.4, 5.5],
     4.5,
     now,
     !liveFixed,
   );
   $("notifTx").textContent = t("notif");
+  $("qrPhone").innerHTML = qrRects(4); // the new ticket QR for gate 1
   $("notif").classList.toggle("hide", !liveFixed);
 }
 function applyLive() {
@@ -884,22 +977,8 @@ function renderIns() {
       null,
       "wait",
     ],
-    [
-      ["مؤسسة فعاليات الجوف", "Al-Jouf Events"],
-      ["مهرجان الزيتون", "Olive Festival"],
-      20000,
-      61,
-      44,
-      "done",
-    ],
-    [
-      ["دار المعارض", "Expo House"],
-      ["معرض الكتاب", "Book Fair"],
-      12000,
-      31,
-      28,
-      "done",
-    ],
+    [["مؤسسة فعاليات الجوف", "Al-Jouf Events"], ["مهرجان الزيتون", "Olive Festival"], 20000, 61, 44, "done"],
+    [["دار المعارض", "Expo House"], ["معرض الكتاب", "Book Fair"], 12000, 31, 28, "done"],
   ];
   const i = lang === "ar" ? 0 : 1;
   $("insBody").innerHTML = rows
@@ -916,11 +995,7 @@ function renderIns() {
     )
     .join("");
   const opp = [
-    [
-      ["مهرجان الشتاء – سكاكا", "Winter Festival – Sakaka"],
-      "10/01/2027",
-      18000,
-    ],
+    [["مهرجان الشتاء – سكاكا", "Winter Festival – Sakaka"], "10/01/2027", 18000],
     [["سباق الهجن الدولي", "International Camel Race"], "25/01/2027", 40000],
     [["حفل اليوم الوطني", "National Day Concert"], "15/02/2027", 30000],
   ];
@@ -965,39 +1040,19 @@ function renderReport() {
     .join("");
   const list = FIXES.filter(([k]) => applied[k]);
   $("appliedList").innerHTML = list.length
-    ? list
-        .map(
-          ([k, v]) =>
-            `<li>${t(k)} <span class="small mut ltr">(−${v})</span></li>`,
-        )
-        .join("")
+    ? list.map(([k, v]) => `<li>${t(k)} <span class="small mut ltr">(−${v})</span></li>`).join("")
     : `<li style="color:var(--mut)">${lang === "ar" ? "ما طبّق المنظم أي تحسين بعد – جرّب من واجهة المنظم" : "No improvements applied yet – try from the organizer view"}</li>`;
   $("repPrem").textContent = formatNumber(calcPremium(s));
-  document.querySelectorAll("#uwOpts .opt").forEach(
-    (b) =>
-      (b.onclick = () => {
-        document
-          .querySelectorAll("#uwOpts .opt")
-          .forEach((x) => x.classList.remove("sel"));
-        b.classList.add("sel");
-      }),
-  );
+  pickDecision(decision);
 }
 /* QR encoded per gate (demo) */
-function drawQR(seed0) {
+function qrRects(seed0) {
   let s = "";
   const r = (x, y) => (s += `<rect x="${x}" y="${y}" width="1" height="1"/>`);
   const fin = (ox, oy) => {
     for (let i = 0; i < 7; i++)
       for (let j = 0; j < 7; j++)
-        if (
-          i === 0 ||
-          j === 0 ||
-          i === 6 ||
-          j === 6 ||
-          (i > 1 && i < 5 && j > 1 && j < 5)
-        )
-          r(ox + i, oy + j);
+        if (i === 0 || j === 0 || i === 6 || j === 6 || (i > 1 && i < 5 && j > 1 && j < 5)) r(ox + i, oy + j);
   };
   fin(0, 0);
   fin(14, 0);
@@ -1009,7 +1064,11 @@ function drawQR(seed0) {
       if ((i < 8 && j < 8) || (i > 12 && j < 8) || (i < 8 && j > 12)) continue;
       if (rnd() > 0.5) r(i, j);
     }
-  $("qr").innerHTML = `<g fill="#101B2D">${s}</g>`;
+  return `<g fill="#101B2D">${s}</g>`;
+}
+
+function drawQR(seed0) {
+  $("qr").innerHTML = qrRects(seed0);
 }
 
 // start

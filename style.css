@@ -961,3 +961,232 @@ tr.click:hover td {
     border-color: #ccc;
   }
 }
+
+/* acknowledgement modal */
+.chk.ack {
+  align-items: flex-start;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  line-height: 1.6;
+}
+.chk.ack input {
+  margin-top: 5px;
+}
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+.opt.sel[data-dec="reject"] {
+  border-color: var(--red);
+  color: var(--red);
+}
+.opt.sel[data-dec="inspect"] {
+  border-color: var(--te);
+  color: var(--te);
+}
+
+/* sign in / registration */
+.auth h2 {
+  font-size: 17px;
+  margin: 18px 0 14px;
+}
+.btn.full {
+  width: 100%;
+  margin-top: 6px;
+}
+.switch {
+  margin-top: 12px;
+}
+.switch a {
+  color: var(--or);
+  cursor: pointer;
+  font-weight: 700;
+  margin-inline-start: 4px;
+}
+.err {
+  color: var(--red);
+  margin-top: 6px;
+  text-align: start;
+}
+.robot {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: var(--tx);
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+.robot .rbox {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--mut);
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.robot.loading .rbox {
+  border-color: var(--te);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+.robot.ok .rbox {
+  border-color: var(--grn);
+  background: var(--grn);
+}
+.robot.ok .rbox::after {
+  content: "✓";
+  color: var(--bg);
+  font-weight: 800;
+}
+.robot .rlogo {
+  width: 26px;
+  height: 26px;
+  margin-inline-start: auto;
+}
+.robot.shake {
+  border-color: var(--red);
+  animation: shake 0.3s;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes shake {
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+.admin-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 11px;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px dashed var(--line);
+  color: var(--mut);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.admin-btn svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--mut);
+}
+.admin-btn:hover {
+  border-color: var(--or);
+  color: var(--or);
+}
+.admin-btn:hover svg {
+  stroke: var(--or);
+}
+
+/* processing fee */
+.pay-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--mut);
+  font-size: 14px;
+}
+.pay-row b {
+  color: var(--tx);
+}
+.pay-row.total {
+  border-bottom: 0;
+  font-size: 16px;
+}
+.pay-row.total b {
+  color: var(--or);
+  font-size: 20px;
+}
+.methods {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.method {
+  background: var(--bg);
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 4px;
+  color: var(--tx);
+  font-weight: 800;
+  font-size: 14px;
+  direction: ltr;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.method small {
+  font-size: 11px;
+  color: var(--mut);
+  font-weight: 600;
+}
+.method.sel {
+  border-color: var(--or);
+  background: rgba(255, 146, 72, 0.08);
+}
+hr.thin {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 16px 0 8px;
+}
+.tiny-note {
+  font-size: 11px;
+  color: var(--mut);
+  line-height: 1.6;
+}
+#s11 .field {
+  margin-bottom: 14px;
+}
+
+.badge.await {
+  font-size: 13px;
+  padding: 8px 14px;
+  align-self: center;
+}
+
+/* visitor notification */
+.notif-title {
+  color: var(--or);
+  font-weight: 800;
+  font-size: 14px;
+  margin-top: 6px;
+}
+.notif-qr {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--mut);
+}
+.notif-qr svg {
+  width: 64px;
+  height: 64px;
+  background: #fff;
+  padding: 4px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
